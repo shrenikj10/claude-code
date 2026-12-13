@@ -64,6 +64,15 @@ Story: Trying to get someone to take a sale. Bombing. New partner. Objections. G
 - Every prospect situation is unique
 - These people don't know anything about fitness, I can't teach that to them
 
+### 7.2 They don't need to sell like me. They need to sell as well as me.
+
+*Captured: 2026-12-13*
+
+- My ego, thinking they can't sell like me, is wrong.
+- They don't need to sell like me. They only need to sell as well as me. These are two different things.
+- **Selling like me** means using my tone, adapting to the way I talk: my vocabulary, my communication, and my nature towards a client or prospect.
+- **Selling as well as me** means following the skeleton (Section 8), but in your own comfort and your own nature. That's what leads to the sale.
+
 ## 8. The cold call script (a skeleton, not something to read)
 
 *Captured: 2026-12-13*
@@ -117,3 +126,4 @@ Answers I get: "It's all right right now." / "It's kind of manual at the moment,
 - **2026-12-13:** Shared the Hormozi slide. Every point is my situation (7.1).
 - **2026-12-13:** Set the rule: nothing inflated, and Claude asks before adding anything.
 - **2026-12-13:** What a script is (a skeleton, not something to read), and my example cold call for Cosmic ERP (Section 8).
+- **2026-12-13:** They don't need to sell like me, they need to sell as well as me (7.2).
